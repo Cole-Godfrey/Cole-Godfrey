@@ -22,7 +22,7 @@
  
  Continual learning research
 
- Working with WSU Everett to build a VR/Desktop educational software for undergrad math students
+ VR Math Viz Software w/WSU Everett
  
  2027 internship
  
