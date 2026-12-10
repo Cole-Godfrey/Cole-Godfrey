@@ -16,11 +16,13 @@
  
  Trading Algos
  
- My personal site (coming soon!!!)
+ My personal site (finally done!!!) - colegodfrey.com
  
  Various freelance work
  
  Continual learning research
+
+ Working with WSU Everett to build a VR/Desktop educational software for undergrad math students
  
  2027 internship
  
