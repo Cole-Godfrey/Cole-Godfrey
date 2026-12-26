@@ -4,7 +4,7 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&color=32A852&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello;+I'm+Cole+Godfrey;" />
 </h1>
 
-<h3 align="center">CS & Safe RL Researcher @ WSU</h3>
+<h3 align="center">CS & Safe RL Researcher @ WSU, BI Assistant @ WSU Foundation</h3>
 
 <br/>
 
@@ -12,6 +12,10 @@
  
  Currently working on:  
    
+ <a href="https://github.com/Cole-Godfrey/whatis.nvim">whatis.nvim</a> - tells you what a cron schedule, an exit code or a timestamp means (<a href="https://cole-godfrey.github.io/whatis.nvim/">try it</a>)
+ 
+ <a href="https://github.com/Cole-Godfrey/keep-advisor">keep-advisor</a> - a second model that checks Claude Code's plan and finished work
+ 
  NFL Big Data Bowl 2027
  
  Trading Algos
@@ -42,19 +46,19 @@
 
 <h3 align="center">Languages</h3>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=py,ts,cpp,c,haskell,java"/>
+    <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,cs,bash,html,css,haskell,java"/>
 </div>
 <br/>
 
 <h3 align="center">Frameworks & Libraries</h3>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=pytorch,nextjs,fastapi,react"/>
+    <img src="https://skillicons.dev/icons?i=pytorch,react,nextjs,nodejs,fastapi,threejs,unity"/>
 </div>
 <br/>
 
 <h3 align="center">Developer Tools</h3>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=docker,git,pycharm,webstorm"/>
+    <img src="https://skillicons.dev/icons?i=git,linux,docker,postgres,vercel,pycharm,webstorm"/>
 </div>
 <br/>
 <hr/>
