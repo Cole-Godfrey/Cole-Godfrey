@@ -12,15 +12,7 @@
  
  Currently working on:  
    
- <a href="https://github.com/Cole-Godfrey/whatis.nvim">whatis.nvim</a> - tells you what a cron schedule, an exit code or a timestamp means (<a href="https://cole-godfrey.github.io/whatis.nvim/">try it</a>)
- 
- <a href="https://github.com/Cole-Godfrey/keep-advisor">keep-advisor</a> - a second model that checks Claude Code's plan and finished work
- 
  NFL Big Data Bowl 2027
- 
- Trading Algos
- 
- My personal site (finally done!!!) - colegodfrey.com
  
  Various freelance work
  
@@ -41,12 +33,38 @@
 
 <hr/>
 
+<h2 align="center">Projects</h2>
+<br/>
+
+<h3 align="center"><a href="https://github.com/Cole-Godfrey/whatis.nvim">whatis.nvim</a></h3>
+<div align="center">
+
+ Tells you what a cron schedule, an exit code or a timestamp means, right where you see it (<a href="https://cole-godfrey.github.io/whatis.nvim/">try it</a>)
+
+ <b>257 unique cloners</b> in its first two days on GitHub
+
+ <img height="36" src="https://skillicons.dev/icons?i=lua,rust,js,wasm,neovim,vscode,githubactions"/>
+</div>
+<br/>
+
+<h3 align="center"><a href="https://github.com/Cole-Godfrey/keep-advisor">keep-advisor</a></h3>
+<div align="center">
+
+ A Claude Code plugin where a second model checks the plan, then the finished work
+
+ <b>92 unique cloners</b> in its first three days on GitHub
+
+ <img height="36" src="https://skillicons.dev/icons?i=js,ts"/>
+</div>
+<br/>
+<hr/>
+
 <h2 align="center">Skills</h2>
 <br/>
 
 <h3 align="center">Languages</h3>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,cs,bash,html,css,haskell,java"/>
+    <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,cs,lua,rust,bash,html,css,wasm,haskell,java"/>
 </div>
 <br/>
 
@@ -58,7 +76,7 @@
 
 <h3 align="center">Developer Tools</h3>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=git,linux,docker,postgres,vercel,pycharm,webstorm"/>
+    <img src="https://skillicons.dev/icons?i=git,githubactions,linux,docker,postgres,vercel,neovim,vscode,pycharm,webstorm"/>
 </div>
 <br/>
 <hr/>
