@@ -57,6 +57,17 @@
  <img height="36" src="https://skillicons.dev/icons?i=js,ts"/>
 </div>
 <br/>
+
+<h3 align="center"><a href="https://github.com/Cole-Godfrey/one-left">one left</a></h3>
+<div align="center">
+
+ My first game, a small puzzle about the last animal in a coin-operated pet shop (<a href="https://cole-godfrey.github.io/one-left/">play it</a>)
+
+ <b>$1 made</b>, which is all it ever can, since the last window costs a dollar and only opens once
+
+ <img height="36" src="https://skillicons.dev/icons?i=js,html,css"/>
+</div>
+<br/>
 <hr/>
 
 <h2 align="center">Skills</h2>
